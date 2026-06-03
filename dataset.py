@@ -1,3 +1,4 @@
+#https://keithito.com/LJ-Speech-Dataset/
 import pandas as pd
 import torch
 import torch.nn.functional as F
